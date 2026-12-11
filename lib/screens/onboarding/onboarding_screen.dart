@@ -1,5 +1,5 @@
-import 'package:material_ui/material_ui.dart  ';
-import '../main_shell.dart';
+import 'package:material_ui/material_ui.dart';
+import 'package:aura_commerce/screens/main_shell.dart';
 
 class OnboardingScreen extends StatefulWidget {
   const OnboardingScreen({super.key});
